@@ -1,0 +1,30 @@
+<name>Bath Spa</name><crs>BTH</crs>
+<name>Birmingham International</name><crs>BHI</crs>
+<name>Bristol Parkway</name><crs>BPW</crs>
+<name>Bristol Temple Meads</name><crs>BRI</crs>
+<name>Crewe</name><crs>CRE</crs>
+<name>Edinburgh</name><crs>EDB</crs>
+<name>Fort William</name><crs>FTW</crs>
+<name>Hastings</name><crs>HGS</crs>
+<name>Inverness</name><crs>INV</crs>
+<name>Ipswich</name><crs>IPS</crs>
+<name>Lapworth</name><crs>LPW</crs>
+<name>Leamington Spa</name><crs>LMS</crs>
+<name>London Euston</name><crs>EUS</crs>
+<name>London Liverpool Street</name><crs>LST</crs>
+<name>London Marylebone</name><crs>MYB</crs>
+<name>London Paddington</name><crs>PAD</crs>
+<name>London Victoria</name><crs>VIC</crs>
+<name>Penzance</name><crs>PNZ</crs>
+<name>Shirley</name><crs>SRL</crs>
+<name>Solihull</name><crs>SOL</crs>
+<name>Sutton</name><crs>SUO</crs>
+<name>Stowmarket</name><crs>SMK</crs>
+<name>Trowbridge</name><crs>TRO</crs>
+<name>Tunbridge Wells</name><crs>TBW</crs>
+
+
+
+
+
+
