@@ -1,12 +1,12 @@
 
 
-# Mini-British-Rail-Departure-Board---3.5inch-ESP32-CYD-version  
-<img width="198" height="332" alt="Departures" src="https://github.com/user-attachments/assets/2be82674-530e-4749-8867-25d3444d4210" />  
+# Mini-British-Rail-Departure-Board-3.5inch-ESP32-CYD-version  
+<img width="198" height="332" alt="Departures" src="https://github.com/user-attachments/assets/2be82674-530e-4749-8867-25d3444d4210" />  <img width="241" height="354" alt="Stations List" src="https://github.com/user-attachments/assets/bed8e6e2-ac39-489f-988c-0da9eb03dfef" />  
 
 Uses ESP32 3.5inch smart display commonly known as a "Cheap Yellow Display" (CYD).  
 Looks like a standard departure display board. Choose from a list of up to 24 user defined stations.   
 This version is based on  https://github.com/Oldmaker49/Mini-National-Rail-Realtime-Departure-Board
-<img width="241" height="354" alt="Stations List" src="https://github.com/user-attachments/assets/bed8e6e2-ac39-489f-988c-0da9eb03dfef" />  
+
 
 This version uses the 3.5inch ESP32 "Cheap Yellow Display" (CYD)  
 Funtionality changes:
@@ -48,7 +48,7 @@ These need to be edited to suit. Be careful to only change the text between the 
 ACCESSING THE NATIONAL RAIL REAL-TIME DATA FEED
 -----------------------------------------------
 Apply on-line for a National Rail Darwin Token  
-To get the token: Visit: https://www.nationalrail.co.uk/100296.aspx  
+To get the token: Visit: https://www.nationalrail.co.uk/developers/darwin-data-feeds/
 Scroll down to the Darwin Data Feeds table. Find the row labelled "LDB Webservice (PV)" and click register here.
 Follow the registration steps. Wait for a bit and you should get an email confirming your account is activated.
 The email also contains your token.  
